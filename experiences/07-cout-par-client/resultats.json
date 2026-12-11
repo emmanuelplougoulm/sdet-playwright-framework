@@ -1,0 +1,735 @@
+{
+  "date": "2026-12-11T21:04:31.852Z",
+  "playwright": "Version 1.64.1",
+  "arrivees": [
+    {
+      "client": "marque-a",
+      "rang": 1,
+      "copie": {
+        "fichiers": 4,
+        "ajoutees": 87,
+        "retirees": 0
+      },
+      "composants": {
+        "fichiers": 8,
+        "ajoutees": 147,
+        "retirees": 0
+      }
+    },
+    {
+      "client": "marque-b",
+      "rang": 2,
+      "copie": {
+        "fichiers": 4,
+        "ajoutees": 90,
+        "retirees": 0,
+        "aAdapter": 9
+      },
+      "composants": {
+        "fichiers": 2,
+        "ajoutees": 9,
+        "retirees": 0
+      }
+    },
+    {
+      "client": "marque-c",
+      "rang": 3,
+      "copie": {
+        "fichiers": 3,
+        "ajoutees": 63,
+        "retirees": 0,
+        "aAdapter": 7
+      },
+      "composants": {
+        "fichiers": 2,
+        "ajoutees": 9,
+        "retirees": 0
+      }
+    },
+    {
+      "client": "marque-d",
+      "rang": 4,
+      "copie": {
+        "fichiers": 4,
+        "ajoutees": 87,
+        "retirees": 0,
+        "aAdapter": 6
+      },
+      "composants": {
+        "fichiers": 2,
+        "ajoutees": 8,
+        "retirees": 0
+      }
+    },
+    {
+      "client": "marque-e",
+      "rang": 5,
+      "copie": {
+        "fichiers": 4,
+        "ajoutees": 90,
+        "retirees": 0,
+        "aAdapter": 8
+      },
+      "composants": {
+        "fichiers": 2,
+        "ajoutees": 10,
+        "retirees": 0
+      }
+    },
+    {
+      "client": "marque-f",
+      "rang": 6,
+      "copie": {
+        "fichiers": 4,
+        "ajoutees": 90,
+        "retirees": 0,
+        "aAdapter": 12
+      },
+      "composants": {
+        "fichiers": 2,
+        "ajoutees": 8,
+        "retirees": 0
+      }
+    },
+    {
+      "client": "marque-g",
+      "rang": 7,
+      "copie": {
+        "fichiers": 4,
+        "ajoutees": 89,
+        "retirees": 0,
+        "aAdapter": 12
+      },
+      "composants": {
+        "fichiers": 2,
+        "ajoutees": 9,
+        "retirees": 0
+      }
+    },
+    {
+      "client": "marque-h",
+      "rang": 8,
+      "copie": {
+        "fichiers": 4,
+        "ajoutees": 90,
+        "retirees": 0,
+        "aAdapter": 9
+      },
+      "composants": {
+        "fichiers": 2,
+        "ajoutees": 9,
+        "retirees": 0
+      }
+    },
+    {
+      "client": "marque-i",
+      "rang": 9,
+      "copie": {
+        "fichiers": 3,
+        "ajoutees": 66,
+        "retirees": 0,
+        "aAdapter": 7
+      },
+      "composants": {
+        "fichiers": 2,
+        "ajoutees": 10,
+        "retirees": 0
+      }
+    },
+    {
+      "client": "marque-j",
+      "rang": 10,
+      "copie": {
+        "fichiers": 4,
+        "ajoutees": 92,
+        "retirees": 0,
+        "aAdapter": 9
+      },
+      "composants": {
+        "fichiers": 2,
+        "ajoutees": 10,
+        "retirees": 0
+      }
+    }
+  ],
+  "changements": {
+    "libelle-commun": {
+      "description": "le bouton « Signer » devient « Signer le dossier », pour tous les clients",
+      "parTaille": [
+        {
+          "clients": 1,
+          "copie": {
+            "fichiers": 1,
+            "ajoutees": 1,
+            "retirees": 1,
+            "testsRelances": 2,
+            "testsAuTotal": 2
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 1,
+            "retirees": 1,
+            "testsRelances": 2,
+            "testsAuTotal": 2
+          }
+        },
+        {
+          "clients": 2,
+          "copie": {
+            "fichiers": 2,
+            "ajoutees": 2,
+            "retirees": 2,
+            "testsRelances": 4,
+            "testsAuTotal": 4
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 1,
+            "retirees": 1,
+            "testsRelances": 4,
+            "testsAuTotal": 4
+          }
+        },
+        {
+          "clients": 3,
+          "copie": {
+            "fichiers": 3,
+            "ajoutees": 3,
+            "retirees": 3,
+            "testsRelances": 6,
+            "testsAuTotal": 6
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 1,
+            "retirees": 1,
+            "testsRelances": 6,
+            "testsAuTotal": 6
+          }
+        },
+        {
+          "clients": 4,
+          "copie": {
+            "fichiers": 4,
+            "ajoutees": 4,
+            "retirees": 4,
+            "testsRelances": 8,
+            "testsAuTotal": 8
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 1,
+            "retirees": 1,
+            "testsRelances": 8,
+            "testsAuTotal": 8
+          }
+        },
+        {
+          "clients": 5,
+          "copie": {
+            "fichiers": 5,
+            "ajoutees": 5,
+            "retirees": 5,
+            "testsRelances": 10,
+            "testsAuTotal": 10
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 1,
+            "retirees": 1,
+            "testsRelances": 10,
+            "testsAuTotal": 10
+          }
+        },
+        {
+          "clients": 6,
+          "copie": {
+            "fichiers": 6,
+            "ajoutees": 6,
+            "retirees": 6,
+            "testsRelances": 12,
+            "testsAuTotal": 12
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 1,
+            "retirees": 1,
+            "testsRelances": 12,
+            "testsAuTotal": 12
+          }
+        },
+        {
+          "clients": 7,
+          "copie": {
+            "fichiers": 7,
+            "ajoutees": 7,
+            "retirees": 7,
+            "testsRelances": 14,
+            "testsAuTotal": 14
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 1,
+            "retirees": 1,
+            "testsRelances": 14,
+            "testsAuTotal": 14
+          }
+        },
+        {
+          "clients": 8,
+          "copie": {
+            "fichiers": 8,
+            "ajoutees": 8,
+            "retirees": 8,
+            "testsRelances": 16,
+            "testsAuTotal": 16
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 1,
+            "retirees": 1,
+            "testsRelances": 16,
+            "testsAuTotal": 16
+          }
+        },
+        {
+          "clients": 9,
+          "copie": {
+            "fichiers": 9,
+            "ajoutees": 9,
+            "retirees": 9,
+            "testsRelances": 18,
+            "testsAuTotal": 18
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 1,
+            "retirees": 1,
+            "testsRelances": 18,
+            "testsAuTotal": 18
+          }
+        },
+        {
+          "clients": 10,
+          "copie": {
+            "fichiers": 10,
+            "ajoutees": 10,
+            "retirees": 10,
+            "testsRelances": 20,
+            "testsAuTotal": 20
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 1,
+            "retirees": 1,
+            "testsRelances": 20,
+            "testsAuTotal": 20
+          }
+        }
+      ],
+      "applicationSeule": {
+        "copie": {
+          "passes": 10,
+          "echecs": 10,
+          "dureeMs": 30389
+        },
+        "composants": {
+          "passes": 10,
+          "echecs": 10,
+          "dureeMs": 30574
+        }
+      },
+      "applicationEtTests": {
+        "copie": {
+          "passes": 20,
+          "echecs": 0,
+          "dureeMs": 2759
+        },
+        "composants": {
+          "passes": 20,
+          "echecs": 0,
+          "dureeMs": 2715
+        }
+      }
+    },
+    "champ-commun": {
+      "description": "un champ obligatoire « Date de naissance » s’ajoute à l’identité, pour tous les clients",
+      "parTaille": [
+        {
+          "clients": 1,
+          "copie": {
+            "fichiers": 1,
+            "ajoutees": 3,
+            "retirees": 0,
+            "testsRelances": 2,
+            "testsAuTotal": 2
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 3,
+            "retirees": 0,
+            "testsRelances": 2,
+            "testsAuTotal": 2
+          }
+        },
+        {
+          "clients": 2,
+          "copie": {
+            "fichiers": 2,
+            "ajoutees": 6,
+            "retirees": 0,
+            "testsRelances": 4,
+            "testsAuTotal": 4
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 3,
+            "retirees": 0,
+            "testsRelances": 4,
+            "testsAuTotal": 4
+          }
+        },
+        {
+          "clients": 3,
+          "copie": {
+            "fichiers": 3,
+            "ajoutees": 9,
+            "retirees": 0,
+            "testsRelances": 6,
+            "testsAuTotal": 6
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 3,
+            "retirees": 0,
+            "testsRelances": 6,
+            "testsAuTotal": 6
+          }
+        },
+        {
+          "clients": 4,
+          "copie": {
+            "fichiers": 4,
+            "ajoutees": 12,
+            "retirees": 0,
+            "testsRelances": 8,
+            "testsAuTotal": 8
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 3,
+            "retirees": 0,
+            "testsRelances": 8,
+            "testsAuTotal": 8
+          }
+        },
+        {
+          "clients": 5,
+          "copie": {
+            "fichiers": 5,
+            "ajoutees": 15,
+            "retirees": 0,
+            "testsRelances": 10,
+            "testsAuTotal": 10
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 3,
+            "retirees": 0,
+            "testsRelances": 10,
+            "testsAuTotal": 10
+          }
+        },
+        {
+          "clients": 6,
+          "copie": {
+            "fichiers": 6,
+            "ajoutees": 18,
+            "retirees": 0,
+            "testsRelances": 12,
+            "testsAuTotal": 12
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 3,
+            "retirees": 0,
+            "testsRelances": 12,
+            "testsAuTotal": 12
+          }
+        },
+        {
+          "clients": 7,
+          "copie": {
+            "fichiers": 7,
+            "ajoutees": 21,
+            "retirees": 0,
+            "testsRelances": 14,
+            "testsAuTotal": 14
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 3,
+            "retirees": 0,
+            "testsRelances": 14,
+            "testsAuTotal": 14
+          }
+        },
+        {
+          "clients": 8,
+          "copie": {
+            "fichiers": 8,
+            "ajoutees": 24,
+            "retirees": 0,
+            "testsRelances": 16,
+            "testsAuTotal": 16
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 3,
+            "retirees": 0,
+            "testsRelances": 16,
+            "testsAuTotal": 16
+          }
+        },
+        {
+          "clients": 9,
+          "copie": {
+            "fichiers": 9,
+            "ajoutees": 27,
+            "retirees": 0,
+            "testsRelances": 18,
+            "testsAuTotal": 18
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 3,
+            "retirees": 0,
+            "testsRelances": 18,
+            "testsAuTotal": 18
+          }
+        },
+        {
+          "clients": 10,
+          "copie": {
+            "fichiers": 10,
+            "ajoutees": 30,
+            "retirees": 0,
+            "testsRelances": 20,
+            "testsAuTotal": 20
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 3,
+            "retirees": 0,
+            "testsRelances": 20,
+            "testsAuTotal": 20
+          }
+        }
+      ],
+      "applicationSeule": {
+        "copie": {
+          "passes": 10,
+          "echecs": 10,
+          "dureeMs": 30259
+        },
+        "composants": {
+          "passes": 10,
+          "echecs": 10,
+          "dureeMs": 30106
+        }
+      },
+      "applicationEtTests": {
+        "copie": {
+          "passes": 20,
+          "echecs": 0,
+          "dureeMs": 2945
+        },
+        "composants": {
+          "passes": 20,
+          "echecs": 0,
+          "dureeMs": 2948
+        }
+      }
+    },
+    "variation-un-client": {
+      "description": "Marque D passe à la zone de dépôt pour son justificatif, les autres clients ne changent pas",
+      "parTaille": [
+        {
+          "clients": 4,
+          "copie": {
+            "fichiers": 1,
+            "ajoutees": 7,
+            "retirees": 5,
+            "testsRelances": 2,
+            "testsAuTotal": 8
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 1,
+            "retirees": 0,
+            "testsRelances": 8,
+            "testsAuTotal": 8
+          }
+        },
+        {
+          "clients": 5,
+          "copie": {
+            "fichiers": 1,
+            "ajoutees": 7,
+            "retirees": 5,
+            "testsRelances": 2,
+            "testsAuTotal": 10
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 1,
+            "retirees": 0,
+            "testsRelances": 10,
+            "testsAuTotal": 10
+          }
+        },
+        {
+          "clients": 6,
+          "copie": {
+            "fichiers": 1,
+            "ajoutees": 7,
+            "retirees": 5,
+            "testsRelances": 2,
+            "testsAuTotal": 12
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 1,
+            "retirees": 0,
+            "testsRelances": 12,
+            "testsAuTotal": 12
+          }
+        },
+        {
+          "clients": 7,
+          "copie": {
+            "fichiers": 1,
+            "ajoutees": 7,
+            "retirees": 5,
+            "testsRelances": 2,
+            "testsAuTotal": 14
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 1,
+            "retirees": 0,
+            "testsRelances": 14,
+            "testsAuTotal": 14
+          }
+        },
+        {
+          "clients": 8,
+          "copie": {
+            "fichiers": 1,
+            "ajoutees": 7,
+            "retirees": 5,
+            "testsRelances": 2,
+            "testsAuTotal": 16
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 1,
+            "retirees": 0,
+            "testsRelances": 16,
+            "testsAuTotal": 16
+          }
+        },
+        {
+          "clients": 9,
+          "copie": {
+            "fichiers": 1,
+            "ajoutees": 7,
+            "retirees": 5,
+            "testsRelances": 2,
+            "testsAuTotal": 18
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 1,
+            "retirees": 0,
+            "testsRelances": 18,
+            "testsAuTotal": 18
+          }
+        },
+        {
+          "clients": 10,
+          "copie": {
+            "fichiers": 1,
+            "ajoutees": 7,
+            "retirees": 5,
+            "testsRelances": 2,
+            "testsAuTotal": 20
+          },
+          "composants": {
+            "fichiers": 1,
+            "ajoutees": 1,
+            "retirees": 0,
+            "testsRelances": 20,
+            "testsAuTotal": 20
+          }
+        }
+      ],
+      "applicationSeule": {
+        "copie": {
+          "passes": 19,
+          "echecs": 1,
+          "dureeMs": 6565
+        },
+        "composants": {
+          "passes": 19,
+          "echecs": 1,
+          "dureeMs": 6520
+        }
+      },
+      "applicationEtTests": {
+        "copie": {
+          "passes": 20,
+          "echecs": 0,
+          "dureeMs": 2777
+        },
+        "composants": {
+          "passes": 20,
+          "echecs": 0,
+          "dureeMs": 2643
+        }
+      }
+    }
+  },
+  "aDixClients": {
+    "copie": {
+      "fichiers": 38,
+      "lignes": 844
+    },
+    "composants": {
+      "fichiers": 17,
+      "lignes": 229
+    }
+  },
+  "durees": {
+    "copie": {
+      "runsMs": [
+        2735,
+        2636,
+        2606,
+        2617,
+        2562
+      ],
+      "medianeMs": 2617
+    },
+    "composants": {
+      "runsMs": [
+        2634,
+        2709,
+        2623,
+        3660,
+        2893
+      ],
+      "medianeMs": 2709
+    }
+  }
+}

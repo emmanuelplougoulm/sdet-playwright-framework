@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Inscription</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 520px; margin: 40px auto; padding: 0 16px; }
+  label { display: block; margin: 12px 0 4px; }
+  input[type=text], input[type=email], input[type=tel], input[type=date] { width: 100%; padding: 8px; box-sizing: border-box; }
+  button { margin-top: 16px; padding: 8px 16px; }
+  .zone { border: 2px dashed #999; padding: 24px; text-align: center; }
+  [role=alert] { color: #b00020; }
+</style>
+</head>
+<body>
+<h1 id="marque"></h1>
+<main id="ecran"></main>
+<script>
+// Application fictive d'inscription en marque blanche (expérience 07).
+// Le même code sert dix clients ; chacun choisit ses étapes et quelques variations.
+const CLIENTS = {
+  'marque-a': { nom: 'Marque A', etapes: ['identite', 'justificatif', 'signature'] },
+  'marque-b': { nom: 'Marque B', etapes: ['identite', 'justificatif', 'signature'], telephone: true },
+  'marque-c': { nom: 'Marque C', etapes: ['identite', 'signature'], suivant: 'Suivant' },
+  'marque-d': { nom: 'Marque D', etapes: ['identite', 'justificatif', 'signature'] },
+  'marque-e': { nom: 'Marque E', etapes: ['identite', 'justificatif', 'signature'], suivant: 'Valider', telephone: true },
+  'marque-f': { nom: 'Marque F', etapes: ['justificatif', 'identite', 'signature'] },
+  'marque-g': { nom: 'Marque G', etapes: ['identite', 'justificatif', 'signature'], depot: 'zone' },
+  'marque-h': { nom: 'Marque H', etapes: ['identite', 'justificatif', 'signature'], signature: 'nom' },
+  'marque-i': { nom: 'Marque I', etapes: ['identite', 'signature'], suivant: 'Suivant', telephone: true },
+  'marque-j': { nom: 'Marque J', etapes: ['identite', 'justificatif', 'signature'], depot: 'zone', signature: 'nom' },
+};
+
+const client = CLIENTS[new URLSearchParams(location.search).get('client')];
+const main = document.getElementById('ecran');
+const etat = { personne: {}, etape: 0 };
+
+function alerter(texte) {
+  const alerte = main.querySelector('[role=alert]');
+  alerte.hidden = false;
+  alerte.textContent = texte;
+}
+
+function suivant() {
+  etat.etape++;
+  afficher();
+}
+
+const ECRANS = {
+  identite() {
+    const champs = [['prenom', 'Prénom', 'text'], ['nom', 'Nom', 'text'], ['email', 'E-mail', 'email']];
+    if (client.telephone) champs.push(['telephone', 'Téléphone', 'tel']);
+    main.innerHTML = '<h2>Vos informations</h2><form novalidate>'
+      + champs.map(([id, libelle, type]) => `<label for="${id}">${libelle}</label><input id="${id}" type="${type}">`).join('')
+      + `<p role="alert" hidden></p><button type="submit">${client.suivant ?? 'Continuer'}</button></form>`;
+    main.querySelector('form').onsubmit = (e) => {
+      e.preventDefault();
+      const vide = champs.find(([id]) => !document.getElementById(id).value.trim());
+      if (vide) return alerter('Champ obligatoire : ' + vide[1]);
+      for (const [id] of champs) etat.personne[id] = document.getElementById(id).value.trim();
+      suivant();
+    };
+  },
+
+  justificatif() {
+    const zone = client.depot === 'zone';
+    main.innerHTML = '<h2>Votre justificatif</h2>'
+      + (zone
+        ? '<div class="zone">Déposez votre fichier ici<br><button type="button" id="choisir">Choisir un fichier</button><input id="fichier" type="file" hidden></div>'
+        : '<label for="fichier">Justificatif</label><input id="fichier" type="file">')
+      + `<p role="status" id="recu"></p><button type="button" id="suivant" disabled>${client.suivant ?? 'Continuer'}</button>`;
+    const input = main.querySelector('#fichier');
+    if (zone) main.querySelector('#choisir').onclick = () => input.click();
+    input.onchange = () => {
+      const fichier = input.files[0];
+      if (!fichier) return;
+      main.querySelector('#recu').textContent = 'Fichier reçu : ' + fichier.name;
+      main.querySelector('#suivant').disabled = false;
+    };
+    main.querySelector('#suivant').onclick = suivant;
+  },
+
+  signature() {
+    const parNom = client.signature === 'nom';
+    main.innerHTML = '<h2>Signature</h2>'
+      + '<label><input type="checkbox" id="accord"> J’accepte les conditions</label>'
+      + (parNom ? '<label for="nomSignature">Saisissez votre nom pour signer</label><input id="nomSignature" type="text">' : '')
+      + '<p role="alert" hidden></p><button type="button" id="signer">Signer</button>';
+    main.querySelector('#signer').onclick = () => {
+      if (!main.querySelector('#accord').checked) return alerter('Vous devez accepter les conditions');
+      if (parNom && main.querySelector('#nomSignature').value.trim() !== etat.personne.nom) return alerter('Le nom ne correspond pas');
+      suivant();
+    };
+  },
+};
+
+function afficher() {
+  const etape = client.etapes[etat.etape];
+  if (etape) return ECRANS[etape]();
+  main.innerHTML = '<h2>Dossier envoyé</h2><p id="merci"></p>';
+  main.querySelector('#merci').textContent = 'Merci ' + (etat.personne.prenom ?? '');
+}
+
+if (client) {
+  document.title = 'Inscription · ' + client.nom;
+  document.getElementById('marque').textContent = client.nom;
+  afficher();
+} else {
+  main.textContent = 'Client inconnu';
+}
+</script>
+</body>
+</html>
