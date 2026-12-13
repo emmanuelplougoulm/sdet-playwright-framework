@@ -1,0 +1,566 @@
+{
+  "date": "2026-12-13T13:22:04.123Z",
+  "phase": "propre",
+  "machine": {
+    "config": "docker-local",
+    "plateforme": "linux",
+    "arch": "arm64",
+    "os": "Linux 6.8.0-117-generic",
+    "cpus": 2,
+    "node": "v26.13.0"
+  },
+  "references": {
+    "dureeMs": 6248,
+    "fichiers": [
+      "carte-systeme.png",
+      "carte-web.png",
+      "page.png"
+    ]
+  },
+  "stabilite": [
+    {
+      "dureeMs": 1492,
+      "echecs": [],
+      "captures": [
+        {
+          "projet": "",
+          "titre": "carte-web",
+          "statut": "passed",
+          "pixels": 0,
+          "ratio": 0,
+          "tailleDifferente": false
+        },
+        {
+          "projet": "",
+          "titre": "carte-systeme",
+          "statut": "passed",
+          "pixels": 0,
+          "ratio": 0,
+          "tailleDifferente": false
+        },
+        {
+          "projet": "",
+          "titre": "page",
+          "statut": "passed",
+          "pixels": 0,
+          "ratio": 0,
+          "tailleDifferente": false
+        }
+      ]
+    },
+    {
+      "dureeMs": 1180,
+      "echecs": [],
+      "captures": [
+        {
+          "projet": "",
+          "titre": "carte-systeme",
+          "statut": "passed",
+          "pixels": 0,
+          "ratio": 0,
+          "tailleDifferente": false
+        },
+        {
+          "projet": "",
+          "titre": "carte-web",
+          "statut": "passed",
+          "pixels": 0,
+          "ratio": 0,
+          "tailleDifferente": false
+        },
+        {
+          "projet": "",
+          "titre": "page",
+          "statut": "passed",
+          "pixels": 0,
+          "ratio": 0,
+          "tailleDifferente": false
+        }
+      ]
+    },
+    {
+      "dureeMs": 1294,
+      "echecs": [],
+      "captures": [
+        {
+          "projet": "",
+          "titre": "carte-systeme",
+          "statut": "passed",
+          "pixels": 0,
+          "ratio": 0,
+          "tailleDifferente": false
+        },
+        {
+          "projet": "",
+          "titre": "carte-web",
+          "statut": "passed",
+          "pixels": 0,
+          "ratio": 0,
+          "tailleDifferente": false
+        },
+        {
+          "projet": "",
+          "titre": "page",
+          "statut": "passed",
+          "pixels": 0,
+          "ratio": 0,
+          "tailleDifferente": false
+        }
+      ]
+    },
+    {
+      "dureeMs": 1425,
+      "echecs": [],
+      "captures": [
+        {
+          "projet": "",
+          "titre": "carte-systeme",
+          "statut": "passed",
+          "pixels": 0,
+          "ratio": 0,
+          "tailleDifferente": false
+        },
+        {
+          "projet": "",
+          "titre": "carte-web",
+          "statut": "passed",
+          "pixels": 0,
+          "ratio": 0,
+          "tailleDifferente": false
+        },
+        {
+          "projet": "",
+          "titre": "page",
+          "statut": "passed",
+          "pixels": 0,
+          "ratio": 0,
+          "tailleDifferente": false
+        }
+      ]
+    },
+    {
+      "dureeMs": 1706,
+      "echecs": [],
+      "captures": [
+        {
+          "projet": "",
+          "titre": "carte-systeme",
+          "statut": "passed",
+          "pixels": 0,
+          "ratio": 0,
+          "tailleDifferente": false
+        },
+        {
+          "projet": "",
+          "titre": "carte-web",
+          "statut": "passed",
+          "pixels": 0,
+          "ratio": 0,
+          "tailleDifferente": false
+        },
+        {
+          "projet": "",
+          "titre": "page",
+          "statut": "passed",
+          "pixels": 0,
+          "ratio": 0,
+          "tailleDifferente": false
+        }
+      ]
+    }
+  ],
+  "defauts": {
+    "D2": [
+      {
+        "echecs": [
+          "carte-web",
+          "carte-systeme",
+          "page"
+        ],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "failed",
+            "pixels": 160,
+            "ratio": 0.002071197411003236,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "failed",
+            "pixels": 110,
+            "ratio": 0.0014239482200647249,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "failed",
+            "pixels": 270,
+            "ratio": 0.000263671875,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(page).toHaveScreenshot(expected) failed"
+          }
+        ]
+      },
+      {
+        "echecs": [
+          "carte-systeme",
+          "carte-web",
+          "page"
+        ],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "failed",
+            "pixels": 110,
+            "ratio": 0.0014239482200647249,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "failed",
+            "pixels": 160,
+            "ratio": 0.002071197411003236,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "failed",
+            "pixels": 270,
+            "ratio": 0.000263671875,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(page).toHaveScreenshot(expected) failed"
+          }
+        ]
+      }
+    ],
+    "D3": [
+      {
+        "echecs": [
+          "carte-web",
+          "carte-systeme",
+          "page"
+        ],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "failed",
+            "pixels": 3114,
+            "ratio": 0.04031067961165048,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "failed",
+            "pixels": 2213,
+            "ratio": 0.02864724919093851,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "failed",
+            "pixels": 5327,
+            "ratio": 0.0052021484375,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(page).toHaveScreenshot(expected) failed"
+          }
+        ]
+      },
+      {
+        "echecs": [
+          "carte-systeme",
+          "carte-web",
+          "page"
+        ],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "failed",
+            "pixels": 2213,
+            "ratio": 0.02864724919093851,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "failed",
+            "pixels": 3114,
+            "ratio": 0.04031067961165048,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "failed",
+            "pixels": 5327,
+            "ratio": 0.0052021484375,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(page).toHaveScreenshot(expected) failed"
+          }
+        ]
+      }
+    ],
+    "D5": [
+      {
+        "echecs": [
+          "carte-systeme",
+          "carte-web",
+          "page"
+        ],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "failed",
+            "pixels": 1652,
+            "ratio": 0.021385113268608414,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "failed",
+            "pixels": 1779,
+            "ratio": 0.023029126213592235,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "failed",
+            "pixels": 3431,
+            "ratio": 0.0033505859375,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(page).toHaveScreenshot(expected) failed"
+          }
+        ]
+      },
+      {
+        "echecs": [
+          "carte-systeme",
+          "carte-web",
+          "page"
+        ],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "failed",
+            "pixels": 1652,
+            "ratio": 0.021385113268608414,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "failed",
+            "pixels": 1779,
+            "ratio": 0.023029126213592235,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "failed",
+            "pixels": 3431,
+            "ratio": 0.0033505859375,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(page).toHaveScreenshot(expected) failed"
+          }
+        ]
+      }
+    ],
+    "D6": [
+      {
+        "echecs": [
+          "carte-web",
+          "carte-systeme",
+          "page"
+        ],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "failed",
+            "pixels": 4470,
+            "ratio": 0.05786407766990291,
+            "tailleDifferente": true,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "failed",
+            "pixels": 3112,
+            "ratio": 0.04028478964401294,
+            "tailleDifferente": true,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "failed",
+            "pixels": 7582,
+            "ratio": 0.007404296875,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(page).toHaveScreenshot(expected) failed"
+          }
+        ]
+      },
+      {
+        "echecs": [
+          "carte-web",
+          "carte-systeme",
+          "page"
+        ],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "failed",
+            "pixels": 4470,
+            "ratio": 0.05786407766990291,
+            "tailleDifferente": true,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "failed",
+            "pixels": 3112,
+            "ratio": 0.04028478964401294,
+            "tailleDifferente": true,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "failed",
+            "pixels": 7582,
+            "ratio": 0.007404296875,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(page).toHaveScreenshot(expected) failed"
+          }
+        ]
+      }
+    ]
+  },
+  "rendu": {
+    "config": "docker-local",
+    "navigateur": "156.0.8078.80",
+    "cartes": {
+      "carte-web": {
+        "hauteurCarte": 309,
+        "blocs": {
+          "h5": {
+            "polices": [
+              "Inter"
+            ],
+            "largeur": 216,
+            "hauteur": 30,
+            "lignes": 1,
+            "deborde": false,
+            "largeurTexte": 177
+          },
+          ".desc": {
+            "polices": [
+              "Inter"
+            ],
+            "largeur": 216,
+            "hauteur": 42,
+            "lignes": 2,
+            "deborde": false,
+            "largeurTexte": 183
+          },
+          ".prix": {
+            "polices": [
+              "Inter"
+            ],
+            "largeur": 216,
+            "hauteur": 24,
+            "lignes": 1,
+            "deborde": false,
+            "largeurTexte": 47
+          },
+          "button": {
+            "polices": [
+              "Inter"
+            ],
+            "largeur": 97,
+            "hauteur": 35,
+            "lignes": 1,
+            "deborde": false,
+            "largeurTexte": 73
+          }
+        }
+      },
+      "carte-systeme": {
+        "hauteurCarte": 309,
+        "blocs": {
+          "h5": {
+            "polices": [
+              "WenQuanYi Zen Hei"
+            ],
+            "largeur": 216,
+            "hauteur": 30,
+            "lignes": 1,
+            "deborde": false,
+            "largeurTexte": 163.73
+          },
+          ".desc": {
+            "polices": [
+              "WenQuanYi Zen Hei"
+            ],
+            "largeur": 216,
+            "hauteur": 42,
+            "lignes": 2,
+            "deborde": false,
+            "largeurTexte": 167.75
+          },
+          ".prix": {
+            "polices": [
+              "WenQuanYi Zen Hei"
+            ],
+            "largeur": 216,
+            "hauteur": 24,
+            "lignes": 1,
+            "deborde": false,
+            "largeurTexte": 52.77
+          },
+          "button": {
+            "polices": [
+              "WenQuanYi Zen Hei"
+            ],
+            "largeur": 90.55,
+            "hauteur": 35,
+            "lignes": 1,
+            "deborde": false,
+            "largeurTexte": 66.55
+          }
+        }
+      }
+    }
+  }
+}

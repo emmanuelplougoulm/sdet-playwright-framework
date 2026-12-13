@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-13T13:23:03.534Z",
+  "phase": "croise",
+  "machine": {
+    "config": "mac-local",
+    "plateforme": "darwin",
+    "arch": "arm64",
+    "os": "Darwin 27.2.0",
+    "cpus": 8,
+    "node": "v22.13.0"
+  },
+  "croise": {
+    "docker-local": [
+      {
+        "echecs": [
+          "carte-systeme",
+          "carte-web",
+          "page"
+        ],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "failed",
+            "pixels": 2388,
+            "ratio": 0.0309126213592233,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "failed",
+            "pixels": 1061,
+            "ratio": 0.01373462783171521,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "failed",
+            "pixels": 3449,
+            "ratio": 0.0033681640625,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(page).toHaveScreenshot(expected) failed"
+          }
+        ]
+      },
+      {
+        "echecs": [
+          "carte-web",
+          "carte-systeme",
+          "page"
+        ],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "failed",
+            "pixels": 1061,
+            "ratio": 0.01373462783171521,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "failed",
+            "pixels": 2388,
+            "ratio": 0.0309126213592233,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "failed",
+            "pixels": 3449,
+            "ratio": 0.0033681640625,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(page).toHaveScreenshot(expected) failed"
+          }
+        ]
+      }
+    ]
+  }
+}

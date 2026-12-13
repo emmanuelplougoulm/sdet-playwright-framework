@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Expérience 09 · page de test</title>
+<style>
+  /* Deux cartes produit identiques, inspirées du site de démo des expériences 04 à 06.
+     Seule la police change : une police web (le même fichier partout) ou la pile système de Bootstrap 5
+     (chaque système prend la sienne). Les défauts s'activent par ?defaut=D2|D3|D5|D6. */
+  @font-face { font-family: "InterLocal"; src: url("inter-400.woff2") format("woff2"); font-weight: 400; font-display: block; }
+  :root { --systeme: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 32px; background: #fff; color: #212529; font-size: 16px; line-height: 1.5; }
+  .grille { display: flex; gap: 32px; align-items: flex-start; }
+  .carte { width: 250px; border: 1px solid #dee2e6; border-radius: 6px; overflow: hidden; }
+  .carte .visuel { height: 120px; background: #e9ecef; }
+  .carte .corps { padding: 1rem; }
+  .carte h5 { margin: 0 0 .25rem; font-size: 20px; font-weight: 400; }
+  .carte .desc { margin: 0 0 .5rem; font-size: 14px; color: #6c757d; }
+  .carte .prix { margin: 0 0 .75rem; font-size: 16px; color: #212529; }
+  .carte .actions { display: flex; gap: 8px; }
+  .carte input { width: 64px; padding: 6px 8px; font: inherit; font-size: 14px; border: 1px solid #ced4da; border-radius: 4px; }
+  .carte button { padding: 6px 12px; font: inherit; font-size: 14px; color: #fff; background: #0d6efd; border: 0; border-radius: 4px; white-space: nowrap; }
+  #carte-web, #carte-web input, #carte-web button { font-family: "InterLocal", sans-serif; }
+  #carte-systeme, #carte-systeme input, #carte-systeme button { font-family: var(--systeme); }
+
+  /* Défauts, les mêmes que dans l'expérience 06 */
+  .D2 .carte .prix { color: #c8c8c8; }                                                /* prix illisible */
+  .D3 .carte, .D3 .carte input, .D3 .carte button { font-family: "PoliceAbsente", serif !important; } /* police de secours */
+  .D5 .carte button { margin-left: -24px; }                                          /* bouton recouvert */
+  .D6 .carte .corps { padding: .75rem; }                                              /* écart d'espacement */
+</style>
+</head>
+<body>
+  <div class="grille">
+    <div class="carte" id="carte-web">
+      <div class="visuel"></div>
+      <div class="corps">
+        <h5>Combination Pliers</h5>
+        <p class="desc">Versatile pliers for gripping, bending and cutting wire.</p>
+        <p class="prix">$14.15</p>
+        <div class="actions"><input type="number" value="1" aria-label="Quantity"><button>Add to cart</button></div>
+      </div>
+    </div>
+    <div class="carte" id="carte-systeme">
+      <div class="visuel"></div>
+      <div class="corps">
+        <h5>Combination Pliers</h5>
+        <p class="desc">Versatile pliers for gripping, bending and cutting wire.</p>
+        <p class="prix">$14.15</p>
+        <div class="actions"><input type="number" value="1" aria-label="Quantity"><button>Add to cart</button></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const d = new URLSearchParams(location.search).get('defaut');
+    if (d) document.body.classList.add(d);
+  </script>
+</body>
+</html>

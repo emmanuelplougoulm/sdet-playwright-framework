@@ -1,0 +1,73 @@
+# Expérience 09 : la même suite visuelle sur les runners GitHub Ubuntu, macOS et Windows, et dans l'image Docker
+# de Playwright. Lancement manuel seulement (onglet Actions), pour ne rien coûter aux autres runs.
+# Voir experiences/09-runners-multi-os/README.md.
+name: Expérience 09 · runners multi-OS
+
+on:
+  workflow_dispatch:
+
+jobs:
+  propre:
+    name: propre · ${{ matrix.config }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { config: ubuntu, os: ubuntu-latest, container: '' }
+          - { config: macos, os: macos-latest, container: '' }
+          - { config: windows, os: windows-latest, container: '' }
+          - { config: docker, os: ubuntu-latest, container: 'mcr.microsoft.com/playwright:v1.64.1-noble' }
+    runs-on: ${{ matrix.os }}
+    container: ${{ matrix.container }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+      - run: npm ci
+      - name: Chromium (hors Docker, où il est déjà installé)
+        if: matrix.config != 'docker'
+        run: npx playwright install ${{ matrix.config == 'ubuntu' && '--with-deps' || '' }} chromium
+      - run: node experiences/09-runners-multi-os/mesure.mjs propre ${{ matrix.config }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exp09-propre-${{ matrix.config }}
+          path: |
+            experiences/09-runners-multi-os/brut/
+            experiences/09-runners-multi-os/references/${{ matrix.config }}/
+          retention-days: 30
+
+  croise:
+    name: croisé · ${{ matrix.config }}
+    needs: propre
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { config: ubuntu, os: ubuntu-latest, container: '' }
+          - { config: macos, os: macos-latest, container: '' }
+          - { config: windows, os: windows-latest, container: '' }
+          - { config: docker, os: ubuntu-latest, container: 'mcr.microsoft.com/playwright:v1.64.1-noble' }
+    runs-on: ${{ matrix.os }}
+    container: ${{ matrix.container }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+      - run: npm ci
+      - name: Chromium (hors Docker, où il est déjà installé)
+        if: matrix.config != 'docker'
+        run: npx playwright install ${{ matrix.config == 'ubuntu' && '--with-deps' || '' }} chromium
+      - name: Références des quatre machines
+        uses: actions/download-artifact@v4
+        with:
+          pattern: exp09-propre-*
+          path: experiences/09-runners-multi-os/
+          merge-multiple: true
+      - run: node experiences/09-runners-multi-os/mesure.mjs croise ${{ matrix.config }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exp09-croise-${{ matrix.config }}
+          path: experiences/09-runners-multi-os/brut/croise-${{ matrix.config }}.json
+          retention-days: 30
