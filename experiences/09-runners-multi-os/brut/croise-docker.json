@@ -1,0 +1,366 @@
+{
+  "date": "2026-12-13T13:31:58.544Z",
+  "phase": "croise",
+  "machine": {
+    "config": "docker",
+    "plateforme": "linux",
+    "arch": "x64",
+    "os": "Linux 7.0.0-1020-azure",
+    "cpus": 4,
+    "node": "v26.13.1"
+  },
+  "croise": {
+    "docker-local": [
+      {
+        "echecs": [],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "passed",
+            "pixels": 0,
+            "ratio": 0,
+            "tailleDifferente": false
+          },
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "passed",
+            "pixels": 0,
+            "ratio": 0,
+            "tailleDifferente": false
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "passed",
+            "pixels": 0,
+            "ratio": 0,
+            "tailleDifferente": false
+          }
+        ]
+      },
+      {
+        "echecs": [],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "passed",
+            "pixels": 0,
+            "ratio": 0,
+            "tailleDifferente": false
+          },
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "passed",
+            "pixels": 0,
+            "ratio": 0,
+            "tailleDifferente": false
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "passed",
+            "pixels": 0,
+            "ratio": 0,
+            "tailleDifferente": false
+          }
+        ]
+      }
+    ],
+    "mac-local": [
+      {
+        "echecs": [
+          "carte-systeme",
+          "carte-web",
+          "page"
+        ],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "failed",
+            "pixels": 2388,
+            "ratio": 0.0309126213592233,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "failed",
+            "pixels": 1061,
+            "ratio": 0.01373462783171521,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "failed",
+            "pixels": 3449,
+            "ratio": 0.0033681640625,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(page).toHaveScreenshot(expected) failed"
+          }
+        ]
+      },
+      {
+        "echecs": [
+          "carte-web",
+          "carte-systeme",
+          "page"
+        ],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "failed",
+            "pixels": 1061,
+            "ratio": 0.01373462783171521,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "failed",
+            "pixels": 2388,
+            "ratio": 0.0309126213592233,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "failed",
+            "pixels": 3449,
+            "ratio": 0.0033681640625,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(page).toHaveScreenshot(expected) failed"
+          }
+        ]
+      }
+    ],
+    "macos": [
+      {
+        "echecs": [
+          "carte-systeme",
+          "carte-web",
+          "page"
+        ],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "failed",
+            "pixels": 2398,
+            "ratio": 0.031042071197411,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "failed",
+            "pixels": 1062,
+            "ratio": 0.01374757281553398,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "failed",
+            "pixels": 3460,
+            "ratio": 0.00337890625,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(page).toHaveScreenshot(expected) failed"
+          }
+        ]
+      },
+      {
+        "echecs": [
+          "carte-systeme",
+          "carte-web",
+          "page"
+        ],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "failed",
+            "pixels": 2398,
+            "ratio": 0.031042071197411,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "failed",
+            "pixels": 1062,
+            "ratio": 0.01374757281553398,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "failed",
+            "pixels": 3460,
+            "ratio": 0.00337890625,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(page).toHaveScreenshot(expected) failed"
+          }
+        ]
+      }
+    ],
+    "ubuntu": [
+      {
+        "echecs": [
+          "carte-systeme",
+          "page"
+        ],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "passed",
+            "pixels": 0,
+            "ratio": 0,
+            "tailleDifferente": false
+          },
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "failed",
+            "pixels": 2949,
+            "ratio": 0.038174757281553395,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "failed",
+            "pixels": 2949,
+            "ratio": 0.0028798828125,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(page).toHaveScreenshot(expected) failed"
+          }
+        ]
+      },
+      {
+        "echecs": [
+          "carte-systeme",
+          "page"
+        ],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "passed",
+            "pixels": 0,
+            "ratio": 0,
+            "tailleDifferente": false
+          },
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "failed",
+            "pixels": 2949,
+            "ratio": 0.038174757281553395,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "failed",
+            "pixels": 2949,
+            "ratio": 0.0028798828125,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(page).toHaveScreenshot(expected) failed"
+          }
+        ]
+      }
+    ],
+    "windows": [
+      {
+        "echecs": [
+          "carte-web",
+          "carte-systeme",
+          "page"
+        ],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "failed",
+            "pixels": 1096,
+            "ratio": 0.014187702265372169,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "failed",
+            "pixels": 2385,
+            "ratio": 0.03087378640776699,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "failed",
+            "pixels": 3481,
+            "ratio": 0.0033994140625,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(page).toHaveScreenshot(expected) failed"
+          }
+        ]
+      },
+      {
+        "echecs": [
+          "carte-web",
+          "carte-systeme",
+          "page"
+        ],
+        "captures": [
+          {
+            "projet": "",
+            "titre": "carte-web",
+            "statut": "failed",
+            "pixels": 1096,
+            "ratio": 0.014187702265372169,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "carte-systeme",
+            "statut": "failed",
+            "pixels": 2385,
+            "ratio": 0.03087378640776699,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(locator).toHaveScreenshot(expected) failed"
+          },
+          {
+            "projet": "",
+            "titre": "page",
+            "statut": "failed",
+            "pixels": 3481,
+            "ratio": 0.0033994140625,
+            "tailleDifferente": false,
+            "erreur": "Error: expect(page).toHaveScreenshot(expected) failed"
+          }
+        ]
+      }
+    ]
+  }
+}
