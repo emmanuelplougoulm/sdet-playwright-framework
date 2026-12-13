@@ -135,6 +135,8 @@ Sur la carte « police web », Inter partout, avec les mêmes largeurs au pixel 
 
 Grille relevée le 13/12/2026 sur docs.github.com (« Actions runner pricing ») ; ce dépôt est public, le run n'a rien coûté. Une minute de macOS coûte un peu plus de 10 fois une minute de Linux.
 
+**Ce qu'aurait coûté ce run sur un dépôt privé** (8 jobs, chacun arrondi à la minute supérieure) : 7 minutes Linux (dont les deux jobs Docker), 3 minutes macOS, 4 minutes Windows, soit 7 × 0,006 + 3 × 0,062 + 4 × 0,010 = **0,27 $**. Le seul job « propre » dans l'image Docker : 2 minutes Linux, soit **0,012 $**.
+
 Jeux de références à maintenir : 1 pour une image Docker partagée, 3 pour une suite par système (4 avec l'image Docker en plus).
 
 ## Hypothèses, écrites avant la mesure sur les runners
